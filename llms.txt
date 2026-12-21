@@ -1,0 +1,20 @@
+# 雀パシャAI
+
+> 雀パシャAIは、リーチ者の河をカメラで撮るだけで、当たり牌の確率と比較的安全な牌をAIが予測する iPhone 向けの麻雀アプリです。配牌の和了確率と役の予測、符・翻・点数の計算、順位ウマ・オカの精算にも対応しています。
+
+- 対応: iPhone（iOS）。日本のリーチ麻雀（4人打ち）向け。
+- 料金: 無料（広告あり）。プレミアムは月額560円・年額2,900円で、全34種の牌の当たり確率、役の全一覧、カスタムルールの保存が使え、広告が消えます。
+- 予測は過去の対局データを学習したAIによる推定で、結果を保証するものではありません。賭けや対戦の機能はありません。
+- App Store: https://apps.apple.com/jp/app/id6849649935
+- 問い合わせ: X の @haipai_checker
+
+## アプリ
+- [雀パシャAI の紹介](https://kuroda00427.github.io/janpasha-ai/): 機能、料金、よくある質問
+- [サポート](https://kuroda00427.github.io/janpasha-ai/support.html): 問い合わせ先、サブスクリプションの解約と復元
+- [プライバシーポリシー](https://kuroda00427.github.io/janpasha-ai/privacy.html)
+
+## 麻雀の解説
+- [危険牌の読み方](https://kuroda00427.github.io/janpasha-ai/kikenhai.html): 現物・筋・壁・字牌による安全牌の選び方
+- [麻雀 点数早見表](https://kuroda00427.github.io/janpasha-ai/tensu-hayamihyo.html): 子・親、ロン・ツモ別の点数の一覧
+- [符計算のやり方](https://kuroda00427.github.io/janpasha-ai/fu-keisan.html): 副底から順に足す5ステップ
+- [ウマ・オカの計算方法](https://kuroda00427.github.io/janpasha-ai/uma-oka.html): 対局後のポイントの計算と例
