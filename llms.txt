@@ -9,12 +9,12 @@
 - 問い合わせ: X の @haipai_checker
 
 ## アプリ
-- [雀パシャAI の紹介](https://kuroda00427.github.io/janpasha-ai/): 機能、料金、よくある質問
-- [サポート](https://kuroda00427.github.io/janpasha-ai/support.html): 問い合わせ先、サブスクリプションの解約と復元
-- [プライバシーポリシー](https://kuroda00427.github.io/janpasha-ai/privacy.html)
+- [雀パシャAI の紹介](https://janpasha-ai.com/): 機能、料金、よくある質問
+- [サポート](https://janpasha-ai.com/support.html): 問い合わせ先、サブスクリプションの解約と復元
+- [プライバシーポリシー](https://janpasha-ai.com/privacy.html)
 
 ## 麻雀の解説
-- [危険牌の読み方](https://kuroda00427.github.io/janpasha-ai/kikenhai.html): 現物・筋・壁・字牌による安全牌の選び方
-- [麻雀 点数早見表](https://kuroda00427.github.io/janpasha-ai/tensu-hayamihyo.html): 子・親、ロン・ツモ別の点数の一覧
-- [符計算のやり方](https://kuroda00427.github.io/janpasha-ai/fu-keisan.html): 副底から順に足す5ステップ
-- [ウマ・オカの計算方法](https://kuroda00427.github.io/janpasha-ai/uma-oka.html): 対局後のポイントの計算と例
+- [危険牌の読み方](https://janpasha-ai.com/kikenhai.html): 現物・筋・壁・字牌による安全牌の選び方
+- [麻雀 点数早見表](https://janpasha-ai.com/tensu-hayamihyo.html): 子・親、ロン・ツモ別の点数の一覧
+- [符計算のやり方](https://janpasha-ai.com/fu-keisan.html): 副底から順に足す5ステップ
+- [ウマ・オカの計算方法](https://janpasha-ai.com/uma-oka.html): 対局後のポイントの計算と例
