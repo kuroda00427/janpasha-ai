@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuroda00427.github.io/janpasha-ai/sitemap.xml
