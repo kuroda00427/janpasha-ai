@@ -14,7 +14,12 @@
 - [プライバシーポリシー](https://janpasha-ai.com/privacy.html)
 
 ## 麻雀の解説
+- [麻雀AIアプリでできること](https://janpasha-ai.com/mahjong-ai-app.html): 危険牌の予測、配牌の評価、カメラでの点数計算と注意点
 - [危険牌の読み方](https://janpasha-ai.com/kikenhai.html): 現物・筋・壁・字牌による安全牌の選び方
+- [ベタオリのやり方](https://janpasha-ai.com/betaori.html): 切る順番と振り込まないためのコツ
+- [押し引きの判断基準](https://janpasha-ai.com/oshihiki.html): リーチを受けたときに見る5つの材料
+- [麻雀の役一覧](https://janpasha-ai.com/yaku-ichiran.html): 翻数別・鳴きの可否つきの全38役
+- [点数計算のやり方](https://janpasha-ai.com/tensu-keisan.html): 翻と符から点数を出す3ステップと計算式
 - [麻雀 点数早見表](https://janpasha-ai.com/tensu-hayamihyo.html): 子・親、ロン・ツモ別の点数の一覧
 - [符計算のやり方](https://janpasha-ai.com/fu-keisan.html): 副底から順に足す5ステップ
 - [ウマ・オカの計算方法](https://janpasha-ai.com/uma-oka.html): 対局後のポイントの計算と例

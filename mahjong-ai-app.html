@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻雀AIアプリでできること｜危険牌の予測・配牌の評価・カメラで点数計算</title>
+<meta name="description" content="麻雀AIアプリで何ができるのかを、危険牌の予測、配牌の評価、カメラでの牌の読み取りと点数計算に分けて説明します。使いどころと、AIの予測を見るときの注意もまとめました。">
+<link rel="canonical" href="https://janpasha-ai.com/mahjong-ai-app.html">
+<meta name="apple-itunes-app" content="app-id=6849649935">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="雀パシャAI">
+<meta property="og:title" content="麻雀AIアプリでできること｜危険牌の予測・配牌の評価・カメラで点数計算">
+<meta property="og:description" content="麻雀AIアプリで何ができるのかを、危険牌の予測、配牌の評価、カメラでの牌の読み取りと点数計算に分けて説明します。使いどころと、AIの予測を見るときの注意もまとめました。">
+<meta property="og:url" content="https://janpasha-ai.com/mahjong-ai-app.html">
+<meta property="og:image" content="https://janpasha-ai.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="msvalidate.01" content="3DD563234EE5E33D2C376020584BDFE2">
+<meta name="twitter:site" content="@haipai_checker">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "麻雀AIアプリでできること", "description": "麻雀AIアプリで何ができるのかを、危険牌の予測、配牌の評価、カメラでの牌の読み取りと点数計算に分けて説明します。使いどころと、AIの予測を見るときの注意もまとめました。", "inLanguage": "ja", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://janpasha-ai.com/mahjong-ai-app.html", "image": "https://janpasha-ai.com/img/og.jpg", "author": {"@type": "Organization", "name": "雀パシャAI", "url": "https://janpasha-ai.com/"}, "publisher": {"@type": "Organization", "name": "雀パシャAI", "logo": {"@type": "ImageObject", "url": "https://janpasha-ai.com/img/icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "雀パシャAI", "item": "https://janpasha-ai.com/"}, {"@type": "ListItem", "position": 2, "name": "麻雀AIアプリでできること", "item": "https://janpasha-ai.com/mahjong-ai-app.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "麻雀AIアプリは無料で使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "雀パシャAIは無料で使えます。点数計算と順位ウマ計算は無料です。危険牌探知と配牌チェッカーは結果の一部を無料で見られ、プレミアム（月額560円・年額2,900円）ですべての結果が見られます。"}}, {"@type": "Question", "name": "AIは相手の待ちを当てられますか？", "acceptedAnswer": {"@type": "Answer", "text": "待ちを言い当てるのではなく、牌ごとの当たりやすさを確率で出します。相手の手牌は見えないので、捨て牌と場の情報からの推定です。"}}, {"@type": "Question", "name": "カメラで撮った写真はどこかに送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "雀パシャAIでは、牌の認識も予測の計算も端末の中で行います。写真や手牌を外部のサーバーに送りません。"}}, {"@type": "Question", "name": "対局中に使ってもいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "同卓者の了解がある場で使ってください。雀荘や大会では、対局中のスマートフォンの使用が禁じられていることがあります。"}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="./"><img src="img/icon.png" alt="" width="36" height="36">雀パシャAI</a>
+<nav><a href="mahjong-ai-app.html">麻雀AIアプリ</a><a href="kikenhai.html">危険牌</a><a href="betaori.html">ベタオリ</a><a href="oshihiki.html">押し引き</a><a href="yaku-ichiran.html">役一覧</a><a href="tensu-keisan.html">点数計算</a><a href="tensu-hayamihyo.html">点数早見表</a><a href="uma-oka.html">ウマ・オカ</a></nav>
+</div></header>
+<article><h1>麻雀AIアプリでできること</h1><p class="meta"><a href="./">雀パシャAI</a> › 麻雀AIアプリでできること　｜　最終更新：<time datetime="2026-12-23">2026年12月23日</time></p><div class="box points"><b>この記事の要点</b><ul><li>ツール型の麻雀AIアプリは、カメラでの牌の読み取り、待ちの予測、配牌の評価、点数計算を代わりに行います。</li><li>危険牌の予測は、リーチ者の河・ドラ・風から、牌ごとの当たり確率を出します。</li><li>点数計算は予測ではなく、ルールどおりの計算です。</li><li>予測は確率の目安です。雀荘や大会では使用が禁じられていることがあります。</li></ul></div>
+<p>麻雀のAIというと対戦相手のAIを思い浮かべますが、手元の対局を助ける「ツール型」のAIアプリもあります。カメラで牌を読み取り、待ちの予測や点数の計算を代わりにやってくれるものです。ここでは、ツール型の麻雀AIアプリで何ができるかを説明します。</p>
+<div class="appbox"><img src="img/icon.png" alt="雀パシャAI" width="64" height="64"><p><b>雀パシャAI</b><br>危険牌の予測・配牌の評価・点数計算・ウマ計算を、1つのアプリで。無料で使えます。</p><a class="btn" href="https://apps.apple.com/jp/app/id6849649935"><small>iPhone アプリ</small>App Store で入手</a></div>
+<h2>1. カメラで牌を読み取る</h2>
+<p>手牌や河にスマートフォンをかざすと、AIが牌の種類をまとめて認識します。1枚ずつ入力する手間がなくなるので、対局の流れを止めずに使えます。読み違いがあったときは、その牌だけタップで直します。</p>
+<h2>2. リーチ者の待ちを予測する（危険牌の予測）</h2>
+<p>リーチ者の捨て牌、ドラ、場風と自風から、どの牌が当たりやすいかを確率で出します。現物・筋・壁といった人の読みは「当たる・当たらない」の二択になりがちですが、AIは34種類の牌それぞれに数字をつけます。現物がないときに、どの牌がましかを比べるのに向いています。</p>
+<p>読み方の基本は<a href="kikenhai.html">危険牌の読み方</a>と<a href="betaori.html">ベタオリのやり方</a>で説明しています。</p>
+<h2>3. 配牌を評価する</h2>
+<p>配られた13枚から、その局で和了れる確率と、和了ったときの平均得点を予測します。立直・平和・断么九など、成立しそうな役も確率つきで並びます。「この配牌は攻める手か、守る手か」を最初に決める材料になります。</p>
+<h2>4. 点数を計算する</h2>
+<p>和了形を読み取り、符・翻・点数を自動で出します。これは予測ではなく、ルールどおりの計算です。符の内訳も出るので、自分の計算の答え合わせに使えます。計算の仕組みは<a href="tensu-keisan.html">点数計算のやり方</a>で説明しています。</p>
+<h2>5. 対局後の精算をする</h2>
+<p>4人の素点を入れると、ウマとオカを含めたポイントに直します。仕組みは<a href="uma-oka.html">ウマ・オカの計算方法</a>のとおりです。</p>
+<h2>AIの予測を見るときの注意</h2>
+<ul><li><b>予測は確率です。</b>当たりやすさの目安で、結果を保証するものではありません。</li>
+<li><b>見えていない情報は使えません。</b>相手の手牌や山の中身はわからないので、河と場の情報からの推定になります。</li>
+<li><b>使う場を選びます。</b>雀荘や大会では、対局中のスマートフォンの使用が禁じられていることがあります。仲間内のセットでは、同卓者の了解を得てから使ってください。対局後の振り返りや、ひとりでの練習にも使えます。</li></ul>
+<h2>雀パシャAIでできること</h2>
+<div class="scroll"><table><thead><tr><th>機能</th><th>入力</th><th>わかること</th></tr></thead><tbody>
+<tr><th>危険牌探知</th><td>リーチ者の河（カメラ・手入力）</td><td>牌ごとの当たり確率、比較的安全な牌</td></tr>
+<tr><th>配牌チェッカー</th><td>手牌13枚（カメラ・手入力）</td><td>和了確率、平均得点、成立しそうな役</td></tr>
+<tr><th>点数計算</th><td>和了形と状況</td><td>符・翻・点数と符の内訳</td></tr>
+<tr><th>順位ウマ計算</th><td>4人の素点</td><td>ウマ・オカ込みのポイント</td></tr></tbody></table></div>
+<p>雀パシャAIは iPhone 向けで、無料で使えます。予測の計算は端末の中で行い、撮った写真を外部に送りません。</p>
+<h2 id="faq">よくある質問</h2><dl class="faq"><dt>麻雀AIアプリは無料で使えますか？</dt><dd>雀パシャAIは無料で使えます。点数計算と順位ウマ計算は無料です。危険牌探知と配牌チェッカーは結果の一部を無料で見られ、プレミアム（月額560円・年額2,900円）ですべての結果が見られます。</dd><dt>AIは相手の待ちを当てられますか？</dt><dd>待ちを言い当てるのではなく、牌ごとの当たりやすさを確率で出します。相手の手牌は見えないので、捨て牌と場の情報からの推定です。</dd><dt>カメラで撮った写真はどこかに送られますか？</dt><dd>雀パシャAIでは、牌の認識も予測の計算も端末の中で行います。写真や手牌を外部のサーバーに送りません。</dd><dt>対局中に使ってもいいですか？</dt><dd>同卓者の了解がある場で使ってください。雀荘や大会では、対局中のスマートフォンの使用が禁じられていることがあります。</dd></dl><div class="appbox"><img src="img/icon.png" alt="雀パシャAI" width="64" height="64"><p><b>雀パシャAI</b><br>河を撮るだけで、牌ごとの当たり確率と比較的安全な牌をAIが出します。</p><a class="btn" href="https://apps.apple.com/jp/app/id6849649935"><small>iPhone アプリ</small>App Store で入手</a></div></article>
+<footer><div class="wrap">
+<p><a href="./">トップ</a><a href="mahjong-ai-app.html">麻雀AIアプリでできること</a><a href="kikenhai.html">危険牌の読み方</a><a href="betaori.html">ベタオリのやり方</a><a href="oshihiki.html">押し引き</a><a href="yaku-ichiran.html">役一覧</a><a href="tensu-keisan.html">点数計算のやり方</a><a href="tensu-hayamihyo.html">点数早見表</a><a href="fu-keisan.html">符計算のやり方</a><a href="uma-oka.html">ウマ・オカの計算</a><a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a></p>
+<p>© 2026 雀パシャAI　本アプリとこのサイトは麻雀の学習・補助用です。金銭を賭ける機能はありません。</p>
+</div></footer>
+</body>
+</html>
